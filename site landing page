@@ -1,0 +1,27 @@
+#Site Landing Page (Agência WP Nauta)
+
+🔗 **Link do Site**: https://wpnauta.com.br
+
+## 📝 **Descrição**  
+Portfólio profissional desenvolvido em WordPress para exibir template lading page. 
+
+### 🛠️ **Tecnologias e Ferramentas**  
+- **WordPress** (CMS principal)  
+- **Tema**: [Astra / Astra child]  
+- **Plugins**:  
+  - Editor Spectra free (construção de páginas)  
+  - All in One Pack SEO Pro (otimização para buscadores)  
+  - WP Form free (formulários de contato)  
+- **Hospedagem**: HostGator 
+- **Outros**: CSS customizado, JavaScript para interações  
+
+## 🚀 **Como Configurar o Projeto Localmente** 
+1. Clone este repositório:  
+   ```bash  
+   git clone https://github.com/seu-usuario/portfolio-wordpress.git  
+   Tenha instalado PHP, MySql e Servidor local Apache. 
+   *Recomendado instalar o XAMPP ou WAMP*
+
+Importe o banco de dados SQL (usando phpMyAdmin).
+
+Configure o wp-config.php com suas credenciais locais.
